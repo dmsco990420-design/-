@@ -1,7 +1,7 @@
 {
-  "app_name": "208",
-  "app_name_ko": "208",
-  "application_id": "com.bitnalhee.theme.snow208",
+  "app_name": "Office Chiikawa",
+  "app_name_ko": "직장인 먼작귀",
+  "application_id": "com.bitnalhee.theme.officechiikawa",
   "colors": {
     "theme_chatroom_input_bar_menu_button_color": "#0D000000",
     "theme_chatroom_input_bar_menu_icon_color": "#FF555555"

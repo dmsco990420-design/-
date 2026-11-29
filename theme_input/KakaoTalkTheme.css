@@ -4,11 +4,11 @@
 
 ManifestStyle
 {
-    -kakaotalk-theme-name: '208';
+    -kakaotalk-theme-name: '직장인 먼작귀';
     -kakaotalk-theme-version: '1.0.0';
     -kakaotalk-theme-url: 'https://applink.a-bly.com/bitnalhee';
     -kakaotalk-author-name: 'bitnalhee';
-    -kakaotalk-theme-id: 'com.bitnalhee.208';
+    -kakaotalk-theme-id: 'com.bitnalhee.officetest';
 }
 
 
@@ -135,7 +135,7 @@ DefaultProfileStyle
 
 BackgroundStyle-ChatRoom
 {
-    background-color: #b2c3e1;
+    background-color: #ffffff;
     -ios-background-image: 'chatroomBgImage@3x.png';
 }
 
@@ -163,30 +163,30 @@ InputBarStyle-Chat
 
 MessageCellStyle-Send
 {
-    -ios-background-image: 'chatroomBubbleSend01.png' 17px 17.5px;
-    -ios-selected-background-image: 'chatroomBubbleSend01Selected.png' 17px 17.5px;
-    -ios-group-background-image: 'chatroomBubbleSend02.png' 17px 17.5px;
-    -ios-group-selected-background-image: 'chatroomBubbleSend02Selected.png' 17px 17.5px;
-    -ios-title-edgeinsets: 11px 13px 11.5px 19px;  /* top, left, bottom, right */
-    -ios-group-title-edgeinsets: 11px 13px 11.5px 19px;
+    -ios-background-image: 'chatroomBubbleSend01.png' 13.5px 55.5px;
+    -ios-selected-background-image: 'chatroomBubbleSend01Selected.png' 13.5px 55.5px;
+    -ios-group-background-image: 'chatroomBubbleSend02.png' 13px 19px;
+    -ios-group-selected-background-image: 'chatroomBubbleSend02Selected.png' 13px 19px;
+    -ios-title-edgeinsets: 49px 9.5px 5px 10.5px;  /* top, left, bottom, right */
+    -ios-group-title-edgeinsets: 10.5px 9.5px 4.5px 10px;
 
-    -ios-text-color: #333333;
-    -ios-selected-text-color: #333333;
-    -ios-unread-text-color: #333333;
+    -ios-text-color: #000000;
+    -ios-selected-text-color: #000000;
+    -ios-unread-text-color: #000000;
 }
 
 MessageCellStyle-Receive
 {
-     -ios-background-image: 'chatroomBubbleReceive01.png' 23px 16.5px;
-     -ios-selected-background-image: 'chatroomBubbleReceive01Selected.png' 23px 16.5px;
-     -ios-group-background-image: 'chatroomBubbleReceive02.png' 23px 16.5px;
-     -ios-group-selected-background-image: 'chatroomBubbleReceive02Selected.png' 23px 16.5px;
-    -ios-title-edgeinsets: 10.5px 19px 12px 13px;  /* top, left, bottom, right */
-    -ios-group-title-edgeinsets: 10.5px 19px 12px 13px;
+     -ios-background-image: 'chatroomBubbleReceive01.png' 53px 55.5px;
+     -ios-selected-background-image: 'chatroomBubbleReceive01Selected.png' 53px 55.5px;
+     -ios-group-background-image: 'chatroomBubbleReceive02.png' 13px 19px;
+     -ios-group-selected-background-image: 'chatroomBubbleReceive02Selected.png' 13px 19px;
+    -ios-title-edgeinsets: 49px 10.5px 5px 9.5px;  /* top, left, bottom, right */
+    -ios-group-title-edgeinsets: 10.5px 9.5px 4.5px 9.5px;
 
-    -ios-text-color: #333333;
-    -ios-selected-text-color: #333333;
-    -ios-unread-text-color: #333333;
+    -ios-text-color: #000000;
+    -ios-selected-text-color: #000000;
+    -ios-unread-text-color: #000000;
 }
 
 
@@ -208,15 +208,15 @@ LabelStyle-PasscodeTitle
 
 PasscodeStyle
 {
-    -ios-bullet-first-image: 'passcodeImgCode@3x.png';
-    -ios-bullet-second-image: 'passcodeImgCode@3x.png';
-    -ios-bullet-third-image: 'passcodeImgCode@3x.png';
-    -ios-bullet-fourth-image: 'passcodeImgCode@3x.png';
+    -ios-bullet-first-image: 'passcodeImgCodeEmpty@3x.png';
+    -ios-bullet-second-image: 'passcodeImgCodeEmpty@3x.png';
+    -ios-bullet-third-image: 'passcodeImgCodeEmpty@3x.png';
+    -ios-bullet-fourth-image: 'passcodeImgCodeEmpty@3x.png';
     
-    -ios-bullet-selected-first-image: 'passcodeImgCodeSelected@3x.png';
-    -ios-bullet-selected-second-image: 'passcodeImgCodeSelected@3x.png';
-    -ios-bullet-selected-third-image: 'passcodeImgCodeSelected@3x.png';
-    -ios-bullet-selected-fourth-image: 'passcodeImgCodeSelected@3x.png';
+    -ios-bullet-selected-first-image: 'passcodeImgCode01Selected@3x.png';
+    -ios-bullet-selected-second-image: 'passcodeImgCode02Selected@3x.png';
+    -ios-bullet-selected-third-image: 'passcodeImgCode03Selected@3x.png';
+    -ios-bullet-selected-fourth-image: 'passcodeImgCode04Selected@3x.png';
     
     -ios-keypad-background-color: #ffffff;
     -ios-keypad-text-normal-color: #000000;
