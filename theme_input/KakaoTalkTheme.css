@@ -4,11 +4,11 @@
 
 ManifestStyle
 {
-    -kakaotalk-theme-name: '열일하는 가나디와 고냐니';
+    -kakaotalk-theme-name: '겨울 털찐카와';
     -kakaotalk-theme-version: '1.0.0';
     -kakaotalk-theme-url: 'https://applink.a-bly.com/bitnalhee';
     -kakaotalk-author-name: 'bitnalhee';
-    -kakaotalk-theme-id: 'com.bitnalhee.office2';
+    -kakaotalk-theme-id: 'com.bitnalhee.winterkawa';
 }
 
 
@@ -135,7 +135,7 @@ DefaultProfileStyle
 
 BackgroundStyle-ChatRoom
 {
-    background-color: #ffffff;
+    background-color: #fff5f4;
     -ios-background-image: 'chatroomBgImage@3x.png';
 }
 
@@ -163,12 +163,12 @@ InputBarStyle-Chat
 
 MessageCellStyle-Send
 {
-    -ios-background-image: 'chatroomBubbleSend01.png' 10px 16.5px;
-    -ios-selected-background-image: 'chatroomBubbleSend01Selected.png' 10px 16.5px;
-    -ios-group-background-image: 'chatroomBubbleSend02.png' 10px 16.5px;
-    -ios-group-selected-background-image: 'chatroomBubbleSend02Selected.png' 10px 16.5px;
-    -ios-title-edgeinsets: 10px 9px 8.5px 39.5px;  /* top, left, bottom, right */
-    -ios-group-title-edgeinsets: 10px 9px 46.5px 39.5px;
+    -ios-background-image: 'chatroomBubbleSend01.png' 10px 61.67px;
+    -ios-selected-background-image: 'chatroomBubbleSend01Selected.png' 10px 61.67px;
+    -ios-group-background-image: 'chatroomBubbleSend02.png' 11.33px 9.67px;
+    -ios-group-selected-background-image: 'chatroomBubbleSend02Selected.png' 11.33px 9.67px;
+    -ios-title-edgeinsets: 58.4px 9.23px 5.87px 54.37px;  /* top, left, bottom, right */
+    -ios-group-title-edgeinsets: 7.13px 11.33px 6.33px 54.47px;
 
     -ios-text-color: #000000;
     -ios-selected-text-color: #000000;
@@ -177,12 +177,12 @@ MessageCellStyle-Send
 
 MessageCellStyle-Receive
 {
-     -ios-background-image: 'chatroomBubbleReceive01.png' 49px 16.5px;
-     -ios-selected-background-image: 'chatroomBubbleReceive01Selected.png' 49px 16.5px;
-     -ios-group-background-image: 'chatroomBubbleReceive02.png' 49px 16.5px;
-     -ios-group-selected-background-image: 'chatroomBubbleReceive02Selected.png' 49px 16.5px;
-    -ios-title-edgeinsets: 10.5px 42px 15px 10px;  /* top, left, bottom, right */
-    -ios-group-title-edgeinsets: 10.5px 42px 50px 10px;
+     -ios-background-image: 'chatroomBubbleReceive01.png' 12.33px 10.33px;
+     -ios-selected-background-image: 'chatroomBubbleReceive01Selected.png' 12.33px 10.33px;
+     -ios-group-background-image: 'chatroomBubbleReceive02.png' 12px 10px;
+     -ios-group-selected-background-image: 'chatroomBubbleReceive02Selected.png' 12px 10px;
+    -ios-title-edgeinsets: 7.73px 12.23px 6.4px 12.23px;  /* top, left, bottom, right */
+    -ios-group-title-edgeinsets: 7.73px 11.9px 6.4px 12.57px;
 
     -ios-text-color: #000000;
     -ios-selected-text-color: #000000;

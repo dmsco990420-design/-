@@ -1,7 +1,7 @@
 {
-  "app_name": "Working Ganadi Gonyani",
-  "app_name_ko": "열일하는 가나디와 고냐니",
-  "application_id": "com.bitnalhee.theme.workingganadi",
+  "app_name": "Winter Kawa",
+  "app_name_ko": "겨울 털찐카와",
+  "application_id": "com.bitnalhee.theme.winterkawa",
   "colors": {
     "theme_chatroom_input_bar_menu_button_color": "#0D000000",
     "theme_chatroom_input_bar_menu_icon_color": "#FF555555"
