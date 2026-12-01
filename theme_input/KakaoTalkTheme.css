@@ -4,11 +4,11 @@
 
 ManifestStyle
 {
-    -kakaotalk-theme-name: '겨울 털찐카와';
+    -kakaotalk-theme-name: '겨울 털찐와레';
     -kakaotalk-theme-version: '1.0.0';
     -kakaotalk-theme-url: 'https://applink.a-bly.com/bitnalhee';
     -kakaotalk-author-name: 'bitnalhee';
-    -kakaotalk-theme-id: 'com.bitnalhee.winterkawa';
+    -kakaotalk-theme-id: 'com.bitnalhee.winterware';
 }
 
 
@@ -135,7 +135,7 @@ DefaultProfileStyle
 
 BackgroundStyle-ChatRoom
 {
-    background-color: #fff5f4;
+    background-color: #eff4fb;
     -ios-background-image: 'chatroomBgImage@3x.png';
 }
 
