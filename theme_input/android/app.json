@@ -3,7 +3,8 @@
   "app_name_ko": "우땅이의 겨울 다크모드",
   "application_id": "com.bitnalhee.theme.woottangwinterdark",
   "colors": {
-    "theme_chatroom_input_bar_menu_button_color": "#0D000000",
-    "theme_chatroom_input_bar_menu_icon_color": "#FF555555"
+    "theme_chatroom_input_bar_menu_button_color": "#1AFFFFFF",
+    "theme_chatroom_input_bar_menu_icon_color": "#FFFFFFFF",
+    "theme_chatroom_input_bar_color": "#FFFFFFFF"
   }
 }
