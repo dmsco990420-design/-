@@ -1,6 +1,6 @@
 {
   "app_name": "Kitty Counter",
-  "app_name_ko": "키티 카운터",
+  "app_name_ko": "키티가 계산을 해요",
   "application_id": "com.bitnalhee.theme.kitty.counter",
   "colors": {
     "theme_chatroom_input_bar_menu_button_color": "#0D000000",
