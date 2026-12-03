@@ -1,7 +1,7 @@
 {
-  "app_name": "Samajiro Nametag",
-  "app_name_ko": "사마지로 네임택",
-  "application_id": "com.bitnalhee.theme.nametag.samajiro",
+  "app_name": "Shisa Nametag",
+  "app_name_ko": "시사 네임택",
+  "application_id": "com.bitnalhee.theme.nametag.shisa",
   "colors": {
     "theme_chatroom_input_bar_menu_button_color": "#0D000000",
     "theme_chatroom_input_bar_menu_icon_color": "#FF555555"

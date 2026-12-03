@@ -4,11 +4,11 @@
 
 ManifestStyle
 {
-    -kakaotalk-theme-name: '사마지로 네임택';
+    -kakaotalk-theme-name: '시사 네임택';
     -kakaotalk-theme-version: '©bitnalhee';
     -kakaotalk-theme-url: 'https://blog.naver.com/eunnlog';
     -kakaotalk-author-name: 'bitnalhee';
-    -kakaotalk-theme-id: 'com.bitnalhee.nametag.samajiro';
+    -kakaotalk-theme-id: 'com.bitnalhee.nametag.shisa';
 }
 
 
@@ -83,7 +83,7 @@ MainViewStyle-Primary
     -ios-normal-background-color: #FFFFFF;                 /* Cell Background */
     -ios-normal-background-alpha: 0.0;
     
-    -ios-selected-background-color: #f8f4ef;             /* Cell Background Pressed */
+    -ios-selected-background-color: #f8f3ee;             /* Cell Background Pressed */
     -ios-selected-background-alpha: 1.0;
 }
 
@@ -135,7 +135,7 @@ DefaultProfileStyle
 
 BackgroundStyle-ChatRoom
 {
-    background-color: #f3eee6;
+    background-color: #f3ebe3;
     -ios-background-image: 'chatroomBgImage.png';
 }
 
