@@ -1,9 +1,9 @@
 {
-  "app_name": "Woottang Winter",
-  "app_name_ko": "우땅이의 겨울",
-  "application_id": "com.bitnalhee.theme.woottangwinter",
+  "app_name": "Babyleaf Patrol",
+  "app_name_ko": "떡잎방범대 출동",
+  "application_id": "com.bitnalhee.theme.babyleaf.patrol",
   "colors": {
     "theme_chatroom_input_bar_menu_button_color": "#0D000000",
-    "theme_chatroom_input_bar_menu_icon_color": "#FF555555"
+    "theme_chatroom_input_bar_menu_icon_color": "#FF8A8580"
   }
 }
