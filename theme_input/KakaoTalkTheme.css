@@ -1,25 +1,25 @@
-﻿ /*
+﻿qhrmfqh/*
  Manifest
  */
 
 ManifestStyle
 {
-    -kakaotalk-theme-name: '우땅이의 겨울 다크모드';
+    -kakaotalk-theme-name: '사마지로 네임택';
     -kakaotalk-theme-version: '©bitnalhee';
     -kakaotalk-theme-url: 'https://blog.naver.com/eunnlog';
     -kakaotalk-author-name: 'bitnalhee';
-    -kakaotalk-theme-id: 'com.bitnalhee.woottangwinterdark';
+    -kakaotalk-theme-id: 'com.bitnalhee.nametag.samajiro';
 }
 
 
-  /*
+ /*
   TabBar Style
   */
  
  TabBarStyle-Main
  {
      /* 배경 이미지 */
-     background-color: #21252e;
+     background-color: ;
      -ios-background-image: 'maintabBgImage.png';		/* 배경 이미지 top-center-crop */
      
      /* 친구탭 */
@@ -52,55 +52,55 @@ ManifestStyle
 }
 
 
-
 /*
  MainView Style
  */
 
 HeaderStyle-Main
 {
-    -ios-text-color: #ffffff;
+    -ios-text-color: #2a2a2a;
 
-    -ios-tab-text-color: #ffffff;
-    -ios-tab-highlighted-text-color: #ffffff;
+    -ios-tab-text-color: #2a2a2a;
+    -ios-tab-highlighted-text-color: #2a2a2a;
 }
 
 MainViewStyle-Primary
 {
-    background-color: #21252e;
+    background-color: #ffffff;
     -ios-background-image: 'mainBgImage.png';
 
-    /* 텍스트 스타일 */
-    -ios-text-color: #ffffff;                                   /* Title : 리스트 목록*/
-    -ios-highlighted-text-color: #ffffff;                       /* Title Pressed */
+    /* 텍스트 스타일 */										/* 이름변경 */
+    -ios-text-color: #2a2a2a;                     		/* Title : 리스트 목록*/
+    -ios-highlighted-text-color: #000000;                   	/* Title Pressed */
     
-    -ios-description-text-color: #c3c9d6;                       /* Description : 상태메세지 */
-    -ios-description-highlighted-text-color: #c3c9d6;           /* Description Pressed */
+    -ios-description-text-color: #2a2a2a;              	/* Description : 상태메세지 */
+    -ios-description-highlighted-text-color: #7b7979;   	/* Description Pressed */
 
-    -ios-paragraph-text-color: #c3c9d6;                         /* Paragraph : 라스트메세지 */ 
-    -ios-paragraph-highlighted-text-color: #c3c9d6;             /* Paragraph Pressed*/
+    -ios-paragraph-text-color: #2a2a2a;                    /* Paragraph : 라스트메세지 */ 
+    -ios-paragraph-highlighted-text-color: #7b7979;          /* Paragraph Pressed*/
 
     /* 셀 스타일 */
-    -ios-normal-background-color: #21252e;                      /* Cell Background */
+    -ios-normal-background-color: #FFFFFF;                 /* Cell Background */
     -ios-normal-background-alpha: 0.0;
     
-    -ios-selected-background-color: #21252e;                    /* Cell Background Pressed */
-    -ios-selected-background-alpha: 0.05;
+    -ios-selected-background-color: #f8f4ef;             /* Cell Background Pressed */
+    -ios-selected-background-alpha: 1.0;
 }
 
 MainViewStyle-Secondary
 {
-    background-color: #21252e;
+    background-color: #ffffff;
 }
 
 SectionTitleStyle-Main
 {    
-    border-color: #21252e;
-    border-alpha: 0.0;
+    border-color: #2a2a2a;
+    border-alpha: 0.09;
     
-    -ios-text-color: #ffffff;
+    -ios-text-color: #2a2a2a;
     -ios-text-alpha: 1.0;
 }
+
 
 /*
  Feature Style
@@ -108,7 +108,7 @@ SectionTitleStyle-Main
 
 FeatureStyle-Primary                                       /* Primary : 버튼 텍스트 */
 {
-    -ios-text-color: #ffffff;
+    -ios-text-color: #2a2a2a;
 }
 
 
@@ -125,7 +125,7 @@ ButtonStyle-AddFriend
 DefaultProfileStyle
 {
     /* 프로필 */
-    -ios-profile-images: 'profileImg01@3x.png';
+    -ios-profile-images: 'profileImg01.png';
 }
 
 
@@ -135,25 +135,25 @@ DefaultProfileStyle
 
 BackgroundStyle-ChatRoom
 {
-    background-color: #21252e;
-    -ios-background-image: 'chatroomBgImage@3x.png';
+    background-color: #f3eee6;
+    -ios-background-image: 'chatroomBgImage.png';
 }
 
 InputBarStyle-Chat
 {
     /* 입력창 배경 */
-    background-color: #313744;
+    background-color: #ffffff;
     
     /* 전송 버튼 */
-    -ios-send-normal-background-color: #ffffff;
-    -ios-send-normal-foreground-color: #050d20;
+    -ios-send-normal-background-color: #000000;
+    -ios-send-normal-foreground-color: #ffffff;
     
-    -ios-send-highlighted-background-color: #c3c9d6;
-    -ios-send-highlighted-foreground-color: #050d20;
+    -ios-send-highlighted-background-color: #000000;
+    -ios-send-highlighted-foreground-color: #ffffff;
 
     /* 그밖의 버튼 */
-    -ios-button-normal-foreground-color: #ffffff;
-    -ios-button-highlighted-foreground-color: #c3c9d6;
+    -ios-button-normal-foreground-color: #000000;
+    -ios-button-highlighted-foreground-color: #000000;
 }
 
 
@@ -161,48 +161,49 @@ InputBarStyle-Chat
  Message Style
  */
 
-MessageCellStyle-Send
-{
-    -ios-background-image: 'chatroomBubbleSend01.png' 12.33px 61.67px;
-    -ios-selected-background-image: 'chatroomBubbleSend01Selected.png' 12.33px 61.67px;
-    -ios-group-background-image: 'chatroomBubbleSend02.png' 12.33px 11.67px;
-    -ios-group-selected-background-image: 'chatroomBubbleSend02Selected.png' 12.33px 11.67px;
-    -ios-title-edgeinsets: 53.1px 9.4px 5.9px 51.4px;  /* top, left, bottom, right */
-    -ios-group-title-edgeinsets: 6.77px 9.4px 5.9px 51.4px;
-
-    -ios-text-color: #ffffff;
-    -ios-selected-text-color: #ffffff;
-    -ios-unread-text-color: #ffffff;
-}
-
 MessageCellStyle-Receive
 {
-     -ios-background-image: 'chatroomBubbleReceive01.png' 44.67px 61.67px;
-     -ios-selected-background-image: 'chatroomBubbleReceive01Selected.png' 44.67px 61.67px;
-     -ios-group-background-image: 'chatroomBubbleReceive02.png' 44.67px 11.67px;
-     -ios-group-selected-background-image: 'chatroomBubbleReceive02Selected.png' 44.67px 11.67px;
-    -ios-title-edgeinsets: 53.1px 41.73px 5.9px 9.57px;  /* top, left, bottom, right */
-    -ios-group-title-edgeinsets: 6.77px 41.73px 5.9px 9.57px;
+    -ios-background-image: 'chatroomBubbleReceive01.png' 43px 4px;
+    -ios-selected-background-image: 'chatroomBubbleReceive01Selected.png' 43px 4px;
+    -ios-group-background-image: 'chatroomBubbleReceive02.png' 43px 4px;
+    -ios-group-selected-background-image: 'chatroomBubbleReceive02Selected.png' 43px 4px;
+    -ios-title-edgeinsets: 8px 39px 8px 9px;  /* top, left, bottom, right */
+    -ios-group-title-edgeinsets: 8px 39px 8px 9px;
 
-    -ios-text-color: #ffffff;
-    -ios-selected-text-color: #ffffff;
-    -ios-unread-text-color: #ffffff;
+    -ios-text-color: #000000;
+    -ios-selected-text-color: #000000;
+    -ios-unread-text-color: #000000;
+}
+
+
+MessageCellStyle-Send
+{
+    -ios-background-image: 'chatroomBubbleSend01.png' 6px 4px;
+    -ios-selected-background-image: 'chatroomBubbleSend01Selected.png' 6px 4px;
+    -ios-group-background-image: 'chatroomBubbleSend02.png' 6px 4px;
+    -ios-group-selected-background-image: 'chatroomBubbleSend02Selected.png' 6px 4px;
+    -ios-title-edgeinsets: 8px 9px 8px 39px;  /* top, left, bottom, right */
+    -ios-group-title-edgeinsets: 8px 9px 8px 39px;
+
+    -ios-text-color: #000000;
+    -ios-selected-text-color: #000000;
+    -ios-unread-text-color: #000000;
 }
 
 
 /*
  Passcode Style
  */
-;
- BackgroundStyle-Passcode
- {
-     background-color: #21252e;
-     -ios-background-image: 'passcodeBgImage@3x.png';
- }
+
+BackgroundStyle-Passcode
+{
+    background-color: #ffffff;
+    -ios-background-image: 'passcodeBgImage.png';
+}
 
 LabelStyle-PasscodeTitle
 {
-    -ios-text-color: #ffffff;
+    -ios-text-color: #000000;
 }
 
 
@@ -218,10 +219,10 @@ PasscodeStyle
     -ios-bullet-selected-third-image: 'passcodeImgCodeSelected@3x.png';
     -ios-bullet-selected-fourth-image: 'passcodeImgCodeSelected@3x.png';
     
-    -ios-keypad-background-color: #21252e;
-    -ios-keypad-text-normal-color: #ffffff;
+    -ios-keypad-background-color: #ffffff;
+    -ios-keypad-text-normal-color: #000000;
         
-    -ios-keypad-number-highlighted-image : 'passcodeKeypadPressed.png';
+    -ios-keypad-number-highlighted-image :'passcodeKeypadPressed.png';
 }
 
 
@@ -231,17 +232,17 @@ PasscodeStyle
 
 BackgroundStyle-MessageNotificationBar
 {
-    background-color: #21252e;
+    background-color: #ffffff;
 }
 
 LabelStyle-MessageNotificationBarName
 {
-    -ios-text-color: #e6e9f0;
+    -ios-text-color: #000000;
 }
 
 LabelStyle-MessageNotificationBarMessage
 {
-    -ios-text-color: #e6e9f0;
+    -ios-text-color: #000000;
 }
 
 
@@ -251,17 +252,17 @@ LabelStyle-MessageNotificationBarMessage
 
 BackgroundStyle-DirectShareBar
 {
-    background-color: #21252e;
+    background-color: #ffffff;
 }
 
 LabelStyle-DirectShareBarName
 {
-    -ios-text-color: #e6e9f0;
+    -ios-text-color: #000000;
 }
 
 LabelStyle-DirectShareBarMessage
 {
-    -ios-text-color: #e6e9f0;
+    -ios-text-color: #000000;
 }
 
 
@@ -270,6 +271,6 @@ LabelStyle-DirectShareBarMessage
  */
 
 BottomBannerStyle {
-    background-color: #21252e;
+    background-color: #ffffff;
 }
 

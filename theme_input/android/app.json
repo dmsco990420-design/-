@@ -1,10 +1,9 @@
 {
-  "app_name": "Woottang Winter Dark",
-  "app_name_ko": "우땅이의 겨울 다크모드",
-  "application_id": "com.bitnalhee.theme.woottangwinterdark",
+  "app_name": "Samajiro Nametag",
+  "app_name_ko": "사마지로 네임택",
+  "application_id": "com.bitnalhee.theme.nametag.samajiro",
   "colors": {
-    "theme_chatroom_input_bar_menu_button_color": "#1AFFFFFF",
-    "theme_chatroom_input_bar_menu_icon_color": "#FFFFFFFF",
-    "theme_chatroom_input_bar_color": "#FFFFFFFF"
+    "theme_chatroom_input_bar_menu_button_color": "#0D000000",
+    "theme_chatroom_input_bar_menu_icon_color": "#FF555555"
   }
 }
